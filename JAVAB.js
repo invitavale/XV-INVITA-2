@@ -352,7 +352,7 @@ function updateMusicIcon() {
 
 // Countdown
 function initializeCountdown() {
-    const targetDate = new Date('2026-12-14T19:00:00-04:00').getTime();
+    const targetDate = new Date(document.body.dataset.ivFecha) /* la fecha va en <body data-iv-fecha> */.getTime();
     
     function updateCountdown() {
         const now = new Date().getTime();
@@ -549,9 +549,6 @@ function showGifts() {
     aquiVaEsto('Aquí va la información para los regalos.');
 }
 
-function confirmAttendance() {
-    aquiVaEsto('Aquí va el enlace de WhatsApp o del formulario para confirmar.');
-}
 
 // Sistema de Toast
 function showToast(title, message) {
@@ -976,3 +973,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar);
     else iniciar();
 })();
+
+// Los nombres muy largos usan una letra más pequeña junto al ciervo
+document.addEventListener('invitavale:listo', e => {
+    const pase = document.querySelector('.pase');
+    if (pase && e.detail) pase.classList.toggle('nombre-largo', e.detail.nombre.length > 24);
+});

@@ -269,7 +269,7 @@ html { background-color: #FFF9F2; }
     width: 100%;
     height: 100vh;
     height: 100svh; /* soporta barras de navegador móviles */
-    background-image: url('foto0.jpg');
+    background-image: url('foto0.jpg?v=2');
     background-size: cover;
     background-position: center 25%;
     background-repeat: no-repeat;
@@ -2687,3 +2687,21 @@ html.intro-lock .hilo-progreso { opacity: 0 !important; }
     .section-title::after { transform: translateX(-50%); opacity: 1; transition: none; }
     .section-title:not(.titulo-visto) { letter-spacing: inherit; }
 }
+
+/* Nombre del invitado y confirmación (panel de Invitavale) */
+.pase[hidden] { display: none; }
+.pase p { margin: 0; }
+.pase h3 { margin: 0.35rem 0 0.5rem; line-height: 1.2; overflow-wrap: anywhere; }
+#iv-confirmar { width: 100%; box-sizing: border-box; }
+#iv-confirmar { --iv-acento: #A95F73; --iv-sobre: #fff; --iv-suave: #6B4A52; --iv-borde: rgba(169, 95, 115, 0.45); --iv-fondo: rgba(255, 250, 246, 0.92); --iv-titulo: 'Playfair Display', serif; order: 3; color: #4d3a3e; }
+#iv-confirmar .iv-h { color: #93405A; }
+.rsvp-container #iv-confirmar .iv-btn { display: block !important; width: 100%; }
+.rsvp-container #iv-confirmar .iv-btn.iv-alt { background: #FFF9F2 !important; color: #93405A !important; border: 1.5px solid #A95F73 !important; box-shadow: none !important; }
+.rsvp-section .whatsapp-icon { height: auto !important; margin: 0 auto 1rem !important; }
+.rsvp-section .whatsapp-icon svg { width: 60px; height: 60px; }
+/* El nombre va junto al ciervo, bajo el arco de flores y antes de las fotos */
+.pase:not([hidden]) { display: flex; align-items: center; gap: 0.4rem; width: 82%; margin: 1.2rem auto 0.6rem; font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 500; line-height: 1.35; color: #3b3029; text-align: left; }
+.pase img { flex: none; width: 40%; max-width: 170px; height: auto; margin-left: -6px; filter: drop-shadow(0 6px 8px rgba(80, 50, 30, 0.3)); }
+.pase div { flex: 1; min-width: 0; }
+.pase h3 { margin: 0.2rem 0 0.35rem; font-family: 'Playfair Display', serif; font-style: italic; font-weight: 600; font-size: clamp(1.5rem, 7vw, 2rem); line-height: 1.15; color: #93405A; text-wrap: balance; }
+.pase.nombre-largo h3 { font-size: clamp(1.25rem, 5.7vw, 1.65rem); }

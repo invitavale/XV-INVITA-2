@@ -1,445 +1,296 @@
 <!DOCTYPE html>
-<html lang="es" class="intro-lock">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mis XV Años · Yerianny Valentina</title>
-    <meta name="description" content="Estás invitado a los XV años de Yerianny Valentina Peña Rosario. Sábado 4 de diciembre, 7:00 PM · Salón Jardín Encantado, Santo Domingo.">
-    <link rel="canonical" href="https://invitavale.com/XV-INVITA-2/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yerianny Valentina · Mis XV Años</title>
+<meta name="description" content="Te invito a celebrar mis XV años · Viernes 31 de diciembre de 2027 · Salón Jardín Encantado">
+<link rel="canonical" href="https://invitavale.com/XV-INVITA-2/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Invitavale">
+<meta property="og:locale" content="es_DO">
+<meta property="og:url" content="https://invitavale.com/XV-INVITA-2/">
+<meta property="og:title" content="Mis XV Años · Yerianny Valentina">
+<meta property="og:description" content="Viernes 31 de diciembre de 2027 · 7:00 p.m. · Salón Jardín Encantado. ¡Toca para abrir tu invitación!">
+<meta property="og:image" content="https://invitavale.com/XV-INVITA-2/vista-previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2c3a20">
+<link rel="preload" as="image" href="intro-poster.jpg">
+<style>
+@font-face{font-family:Play;src:url(playfair-display-latin-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Play;src:url(playfair-display-latin-500-italic.woff2);font-style:italic;font-weight:500;font-display:swap}
+@font-face{font-family:Int;src:url(inter-latin-400-normal.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Int;src:url(inter-latin-500-normal.woff2);font-weight:500;font-display:swap}
+:root{--verde:#2f5019;--rosa:#99506a;--oro:#dfb964;--tinta:#3a3830}
+*{box-sizing:border-box;margin:0}
+html{background:#2c3a20}
+body{color:var(--tinta);font:17px/1.55 Int,system-ui,sans-serif;text-align:center;-webkit-text-size-adjust:100%}
+body.cerrada{position:fixed;inset:0;overflow:hidden}
+img{display:block;max-width:none}
+[hidden]{display:none!important}
+#todo{position:relative;max-width:480px;margin:0 auto;overflow:clip;background:#fce9e4}
+#luz{position:sticky;top:0;height:100vh;margin-bottom:-100vh;background:url(img/magico.jpg) 50% 50%/cover}
+section{position:relative}
+h2{font:600 clamp(33px,9.3vw,42px)/1.18 Play,serif;color:var(--verde);text-shadow:0 0 18px #fff8dc,0 0 6px #fff8dc}
+h2:after{content:"";display:block;width:0;height:9px;margin:13px auto 0;background:radial-gradient(circle,#c9a05a 3px,transparent 3.6px),linear-gradient(90deg,transparent,#c9a05a,transparent) 50% 50%/100% 1px no-repeat;transition:width 1.3s .35s}
+h2.ve:after{width:150px}
+h3{font:600 21px/1.3 Play,serif;color:var(--verde)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 30px;border:0;border-radius:99px;background:linear-gradient(100deg,var(--rosa),#b9687f);color:#fff;font:500 17px Int,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 0 0 4px #fff6,0 0 26px 4px #ffd98acc;animation:late 3.4s ease-in-out infinite}
+@keyframes late{50%{box-shadow:0 0 0 5px #fff8,0 0 38px 10px #ffd98a}}
+.vd{background:var(--verde)}
+button:focus-visible,a:focus-visible,#puerta:focus-visible{outline:3px solid var(--oro);outline-offset:4px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s,transform 1.1s cubic-bezier(.2,.7,.2,1)}.rv.ve{opacity:1;transform:none}
+.card{margin:0 auto;width:calc(100% - 112px);background:#fffaf0e8;border:1.5px solid var(--oro);border-radius:22px;padding:26px 18px;box-shadow:0 0 0 5px #fffaf055,0 0 38px 8px #ffd98a99}
 
-    <!-- Vista previa al compartir (WhatsApp, Facebook, Instagram, Telegram) -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Invitavale">
-    <meta property="og:locale" content="es_DO">
-    <meta property="og:url" content="https://invitavale.com/XV-INVITA-2/">
-    <meta property="og:title" content="Mis XV Años · Yerianny Valentina">
-    <meta property="og:description" content="Sábado 4 de diciembre · 7:00 PM · Salón Jardín Encantado, Santo Domingo. ¡Toca para abrir tu invitación!">
-    <meta property="og:image" content="https://invitavale.com/XV-INVITA-2/og-imagen.jpg">
-    <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Puerta encantada con el nombre Yerianny Valentina - Mis XV">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Mis XV Años · Yerianny Valentina">
-    <meta name="twitter:description" content="Sábado 4 de diciembre · 7:00 PM · Salón Jardín Encantado, Santo Domingo.">
-    <meta name="twitter:image" content="https://invitavale.com/XV-INVITA-2/og-imagen.jpg">
-    <meta name="theme-color" content="#A95F73">
-    <link rel="preload" as="image" href="intro-poster.jpg">
-    <link rel="preload" as="image" href="foto0.jpg?v=2">
-    <link rel="preload" as="image" href="mariposa.webp">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="CCSB.css?v=28">
-    <script src="https://cdn.lordicon.com/lordicon.js"></script>
-    <style>
-        /* Carrusel: 3 imágenes simultáneamente con foto central destacada */
-        .carousel-track-container {
-            overflow: hidden;
-            width: 100%;
-            position: relative;
-        }
-        .carousel-track {
-            display: flex;
-            transition: transform 0.5s ease;
-            width: 100%;
-            overflow: visible;
-        }
-        .carousel-item {
-            flex: 0 0 33.333%; /* 3 imágenes por fila en PC */
-            box-sizing: border-box;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 0; /* usamos gap del track para separación */
-        }
-        .carousel-item img {
-            display: block;
-            width: auto;
-            height: auto;
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: contain;
-            border-radius: 0;
-            box-shadow: 0 10px 24px rgba(169,95,115,0.35);
-            transition: transform 0.25s ease, box-shadow 0.25s ease;
-        }
+/* entrada */
+#puerta{position:fixed;inset:0;z-index:50;background:#2c1a0c;overflow:hidden;cursor:pointer;transition:opacity 1.5s}
+#puerta.fuera{opacity:0;pointer-events:none}
+#puerta video{position:absolute;top:0;left:50%;width:min(100%,480px);height:100%;transform:translateX(-50%);object-fit:cover}
+#toca{position:absolute;left:0;right:0;bottom:max(48px,7vh);transition:opacity .4s}.va #toca{opacity:0}
+#saltar{position:absolute;right:max(14px,calc(50% - 226px));bottom:20px;min-height:44px;padding:0 18px;border:1px solid #fff9;border-radius:99px;background:#2c1a0c99;color:#fff;font:500 15px Int;opacity:0;pointer-events:none;transition:.5s 1s;cursor:pointer}.va #saltar{opacity:1;pointer-events:auto}
 
-        /* Marco tipo polaroid ajustado al tamaño real de cada foto:
-           delgado en los tres lados y un poco más grueso en la base. */
-        .framed-photo {
-            width: auto !important;
-            height: auto !important;
-            max-width: 100% !important;
-            max-height: 100% !important;
-            box-sizing: border-box !important;
-            margin: 0 auto;
-            object-fit: contain !important;
-            background: #A95F73 !important;
-            border: 6px solid #A95F73 !important;
-            border-bottom-width: 20px !important;
-        }
+/* portada: la foto completa */
+#marco{position:relative;transform-origin:50% 60%;animation:respira 16s ease-in-out infinite alternate}#portada .foto{width:100%;height:auto;-webkit-mask:linear-gradient(#000 78%,transparent 99%);mask:linear-gradient(#000 78%,transparent 99%)}
+@keyframes respira{to{transform:scale(1.035)}}
+#fecha{position:absolute;left:64.6%;width:23.6%;top:0;aspect-ratio:1;font:600 clamp(14px,4.1vw,19.7px)/1 Play;letter-spacing:.06em;color:#f3dfae;font-variant-numeric:lining-nums;white-space:nowrap}
+.halo{position:absolute;border-radius:50%;background:radial-gradient(closest-side,#ffdf93b8,#ffc65a40 55%,transparent);mix-blend-mode:screen;animation:llama 3.8s ease-in-out infinite;pointer-events:none}
+@keyframes llama{50%{opacity:.35;transform:scale(.86)}}
+#portada .t{position:relative;z-index:2;margin-top:-13%;padding-bottom:104px}
+#portada h1{font:600 clamp(48px,13.6vw,64px)/1.04 Play;color:var(--verde);text-shadow:0 0 4px #fff6d8,0 0 14px #fff6d8,0 0 32px #ffe9b0;margin-bottom:12px}
+#portada .pie{position:absolute;left:0;bottom:-30px;width:100%;-webkit-mask:linear-gradient(#000 88%,transparent);mask:linear-gradient(#000 88%,transparent)}
 
-        @media (min-width: 769px) {
-            .carousel-item.is-center .framed-photo {
-                transform: scale(1.12) rotate(-0.2deg);
-                box-shadow: 0 34px 68px rgba(201,168,93,0.45);
-            }
-        }
-        
-        /* Mobile: una imagen centrada */
-        @media (max-width: 768px) {
-            .carousel-item {
-                flex: 0 0 100% !important; /* 1 imagen por vista en móvil */
-                padding: 0 6px !important;
-                height: 380px !important;
-                display: flex !important;
-                justify-content: center !important;
-                align-items: center !important;
-            }
-            .carousel-item img {
-                width: auto !important;
-                height: auto !important;
-                max-width: 100% !important;
-                max-height: 380px !important;
-                object-fit: contain !important;
-                transform: none !important;
-            }
-            .framed-photo {
-                border-width: 4px !important;
-                border-bottom-width: 14px !important;
-            }
-            
-            .carousel-track-container {
-                height: auto !important;
-            }
-        }
-        
-        @media (max-width: 480px) {
-            .carousel-item img {
-                width: auto !important;
-                height: auto !important;
-                max-width: 100% !important;
-                max-height: 320px !important;
-                object-fit: contain !important;
-                border-radius: 0;
-                transform: none !important;
-            }
-            .framed-photo {
-                border-width: 3px !important;
-                border-bottom-width: 10px !important;
-            }
-            
-            .carousel-item {
-                flex: 0 0 100% !important;
-                padding: 0 8px !important;
-                height: 320px !important;
-            }
-            
-            .carousel-track-container {
-                height: auto !important;
-            }
-        }
-        .carousel-container {
-            position: relative;
-            width: 100%;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        .carousel-btn {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: #fff;
-            border: none;
-            font-size: 2rem;
-            cursor: pointer;
-            z-index: 2;
-            padding: 0 10px;
-            border-radius: 50%;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        }
+#portada .letras{position:absolute;left:0;top:0}
 
-        /* Ajuste temporal: mantener altura visible sin tocar el attachment */
-        @media (min-width: 1025px) {
-            .hero-section {
-                background-image: url('foto0.jpg?v=2') !important;
-            }
-        }
+/* faltan y fiesta */
+#fiesta{aspect-ratio:840/1871;padding:29% 0 0;margin-top:-26px}
+#fiesta .bq{position:absolute;inset:0;background:url(img/fondo-bosque.webp) 0 0/100% 100%;-webkit-mask:linear-gradient(transparent,#000 7%,#000 88%,transparent);mask:linear-gradient(transparent,#000 7%,#000 88%,transparent)}
+#fiesta>*{position:relative}#fiesta>.bq{position:absolute}
+#cuenta{display:flex;justify-content:center;margin-top:12px}
+#cuenta span{width:62px;font-size:14px}#cuenta span+span{border-left:1px solid #c9a05a66}
+#cuenta b{display:block;font:600 30px/1.15 Play;color:var(--rosa);font-variant-numeric:lining-nums}
+#corona{width:32%;margin:5% auto 3%;filter:drop-shadow(0 0 10px #ffe9a8)}
+#fiesta h2.m{font-size:clamp(28px,7.7vw,35px)}
+.g{font:600 clamp(20px,5.5vw,25px)/1.35 Play;font-variant-numeric:lining-nums;margin-top:12px}
 
-    </style>
+/* jardin */
+#jardin{position:relative;margin-top:-70px}
+#jardin .lat{position:absolute;inset:0;background:url(img/laterales-medio.webp) 0 0/100% auto repeat-y;-webkit-mask:linear-gradient(transparent 60px,#000 360px,#000 calc(100% - 420px),transparent calc(100% - 180px));mask:linear-gradient(transparent 60px,#000 360px,#000 calc(100% - 420px),transparent calc(100% - 180px))}
+#jardin .sup{position:absolute;top:0;left:0;width:100%;-webkit-mask:linear-gradient(transparent,#000 40px);mask:linear-gradient(transparent,#000 40px)}
+#jardin .inf{position:absolute;bottom:0;left:0;width:100%}
+#pase{padding:140px 60px 0}#pase img{width:120px;height:auto;margin:0 auto 10px}
+#fotos{padding:142px 0 60px}#pase:not([hidden])+#fotos{padding-top:60px}
+#fotos h2,#album h2,#confirmar h2{padding:0 62px}
+#arco{position:relative;margin:26px 36px 0;aspect-ratio:310/480;border-radius:170px 170px 18px 18px;overflow:hidden;border:4px solid #d3ae67;box-shadow:0 0 46px 12px #ffd98acc;cursor:pointer;touch-action:pan-y;background:#40301f}
+#arco figure{position:absolute;inset:0;opacity:0;transform:scale(1.08);transition:opacity 1.1s,transform 5s ease-out}#arco figure.si{opacity:1;transform:none}
+#arco img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+#arco figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 0 20px;background:linear-gradient(transparent,#1c1208aa);color:#fff;font:italic 500 24px Play}
+#mini{display:flex;justify-content:center;gap:10px;margin-top:22px}#mini button{width:54px;height:66px;padding:0;border:2px solid #fff;border-radius:27px 27px 8px 8px;overflow:hidden;opacity:.75;cursor:pointer;transition:.4s;background:none}#mini img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}#mini [aria-pressed=true]{opacity:1;border-color:#d3ae67;box-shadow:0 0 16px 4px #ffd98a}
+#detalles{padding:50px 0 40px}#detalles .card{margin-top:28px}
+.ficha{position:relative;margin-top:26px}.ficha+.ficha{margin-top:46px}.ficha:before{content:"";position:absolute;left:50%;top:-20px;width:290px;height:260px;margin-left:-145px;background:radial-gradient(closest-side,#fff3c4,#ffe09a77 50%,transparent)}
+.ico{position:relative;z-index:2;height:auto;margin:0 auto;filter:drop-shadow(0 8px 10px #99506a33) drop-shadow(0 0 14px #ffe3a0)}
+.ficha .card{position:relative;padding-top:50px}.ficha h3{font-size:25px;line-height:1.2}
+.lema{font:italic 500 20px/1.3 Play;color:var(--rosa);margin-top:6px}
+.farol{transform-origin:60% 0;animation:mece 5s ease-in-out infinite alternate}@keyframes mece{from{rotate:-3deg}to{rotate:3deg}}
+#tonos{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 6px;margin:20px -8px 22px}#tonos span{width:76px;font-size:14px;line-height:1.3}#tonos img{width:50px;height:auto;margin:0 auto 3px;animation:aletea 2.6s ease-in-out infinite;filter:drop-shadow(0 3px 5px #0002)}#tonos span:nth-child(2n) img{animation-delay:-1.1s}#tonos span:nth-child(3n) img{animation-delay:-1.8s}
+@keyframes aletea{0%,60%,100%{transform:none}70%{transform:translateY(-6px) scaleX(.5)}80%{transform:translateY(-8px)}90%{transform:translateY(-3px) scaleX(.6)}}
+.nota{text-wrap:balance;margin-top:20px;padding-top:14px;border-top:1px solid #dfb96477;font-size:15px}
+.mas{display:grid;grid-template-rows:0fr;transition:grid-template-rows .9s cubic-bezier(.4,0,.2,1)}.mas.ve{grid-template-rows:1fr}.mas>div{overflow:hidden;visibility:hidden;transition:visibility .9s}.mas.ve>div{visibility:visible}
+#ropa{width:calc(100% + 20px);margin:22px -10px 0}
+
+/* album */
+#album{padding:60px 0 50px}
+#escena{position:relative;width:330px;height:500px;margin:14px auto 0}
+#hada{position:absolute;right:-4px;top:0;width:186px;padding:0;border:0;background:none;cursor:pointer;z-index:2;animation:flota 5s ease-in-out infinite;-webkit-tap-highlight-color:transparent}#hada img{width:100%;height:auto;filter:drop-shadow(0 0 16px #ffd98a)}
+@keyframes flota{50%{transform:translateY(-12px) rotate(-1.5deg)}}
+#qr{position:absolute;left:50px;top:252px;width:230px;height:230px;border-radius:20px;border:2px solid #d3ae67;background:#fffaf0;box-shadow:0 0 40px 10px #ffdc9099;display:grid;place-items:center;transition:box-shadow 1.5s 1.5s}.on #qr{box-shadow:0 0 70px 24px #ffdc90}
+#qr p{font:italic 500 21px/1.35 Play;color:var(--verde);transition:opacity .4s}.on #qr p{opacity:0}
+#escena canvas{position:absolute;left:0;top:0;width:330px;height:500px;pointer-events:none;z-index:3}
+
+/* regalos */
+#regalos{padding:60px 0 40px}
+#caja{position:relative;display:block;width:250px;aspect-ratio:948/828;margin:34px auto 0;transition:margin 1s;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#caja>img{position:absolute;inset:0;width:100%;height:100%}
+#caja .r{position:absolute;left:-10%;top:-45%;width:120%;height:130%;background:radial-gradient(closest-side,#fff6cf,#ffdf9aaa 40%,transparent);opacity:.35;transform:scale(.6);transition:1s}
+#caja.on{margin-top:96px}#caja>img{filter:drop-shadow(0 6px 8px #99506a33)}#tapa{transform-origin:85% 50%;transition:transform 1.1s cubic-bezier(.3,1.25,.5,1)}
+#rayo{position:absolute;left:50%;bottom:50%;width:300px;height:230px;margin-left:-150px;background:radial-gradient(46% 100% at 50% 100%,#fff3c8,#ffe9a8b0 40%,transparent);opacity:0;transform:scaleY(.2);transform-origin:50% 100%;transition:1.1s .15s}#caja.on #rayo{opacity:1;transform:none}
+#caja:not(.on) #tapa{animation:sal 3.2s ease-in-out infinite}@keyframes sal{0%,70%,100%{transform:none}76%{transform:translateY(-7px) rotate(-2deg)}82%{transform:none}88%{transform:translateY(-4px) rotate(1.4deg)}}
+#caja.on #tapa{transform:translate(10%,-34%) rotate(15deg)}#caja.on .r{opacity:1;transform:none}
+#caja .mp{left:36%;top:30%;width:52px;opacity:0;animation:none}#caja.on .mp{animation:sube 4.2s var(--d) cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes sube{0%{opacity:0;transform:scale(.2)}14%{opacity:1}75%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r))}}
+.sug{margin:14px auto 24px}.sug ul{list-style:none;padding:0;margin-top:6px;line-height:1.8}
+
+/* confirmar */
+#carta{position:relative;display:block;width:190px;margin:0 auto 14px;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;animation:flota 5s ease-in-out infinite}#carta img{position:relative;width:100%;height:auto;filter:drop-shadow(0 8px 10px #99506a33) drop-shadow(0 0 14px #ffe3a0)}
+#carta:before{content:"";position:absolute;inset:-28%;background:radial-gradient(closest-side,#fff3c4,#ffe09a77 50%,transparent);animation:llama 3.8s ease-in-out infinite}
+#confirmar{padding:60px 0 0}#confirmar>p{padding:0 66px;margin-top:10px}
+#iv-confirmar{--iv-acento:#99506a;--iv-suave:#5a564a;--iv-borde:#dfb964;--iv-fondo:#fffaf0;--iv-radio:14px;--iv-titulo:Play,serif;width:calc(100% - 100px);margin:22px auto 0!important;min-height:90px}
+#iv-confirmar .iv-h{color:var(--verde);font-weight:600}#iv-confirmar .iv-btn{box-shadow:0 0 22px 3px #ffd98aaa}#iv-confirmar .iv-btn.iv-alt{background:#fffaf0;box-shadow:none}
+#fin{position:relative;padding:86px 0 0;height:640px}#fin h2{font-size:clamp(34px,9.6vw,44px)}#fin h2:after{display:none}
+#ciervo{position:absolute;left:50%;bottom:34px;width:216px;margin-left:-108px;filter:drop-shadow(0 0 18px #ffe9a8);z-index:1}
+#ciervo.rv{transform:translateX(-70px)}#ciervo.ve{transform:none;transition:opacity 1.4s,transform 2.4s cubic-bezier(.2,.7,.2,1)}
+
+/* mariposas, luces, musica */
+.mp{position:absolute;pointer-events:none;z-index:4;filter:drop-shadow(0 0 9px #ffd98a);animation:vuela var(--t,17s) ease-in-out infinite alternate}
+@keyframes vuela{0%{transform:rotate(-14deg)}25%{transform:translate(var(--a),-46px) rotate(16deg)}50%{transform:translate(calc(var(--a)*.3),-96px) rotate(-10deg)}75%{transform:translate(calc(var(--a)*-.4),-28px) rotate(20deg)}100%{transform:translate(calc(var(--a)*.8),40px) rotate(-18deg)}}
+#chispas{position:fixed;left:50%;top:0;width:min(100%,480px);height:100%;transform:translateX(-50%);pointer-events:none;z-index:20}
+#mus{position:fixed;z-index:21;top:14px;right:max(14px,calc(50% - 226px));width:46px;height:46px;border-radius:50%;border:1px solid var(--oro);background:#fffaf0e0;color:var(--rosa);display:grid;place-items:center;cursor:pointer}
+.cerrada #mus,.cerrada #chispas{opacity:0;pointer-events:none}#mus.no:after{content:"";position:absolute;width:26px;height:2px;background:currentColor;rotate:-45deg}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition-duration:.01s!important}.rv{opacity:1;transform:none!important}}
+</style>
 </head>
-<body data-iv-fecha="2027-12-04T19:00:00-04:00">
-    <div class="main-center">
-        <!-- Intro: video de la puerta. Al tocarlo arranca todo (video + música) -->
-        <div id="introVideo" class="intro-video" role="button" tabindex="0"
-             aria-label="Toca para abrir la invitación de Yerianny Valentina">
-            <video id="doorVideo" poster="intro-poster.jpg"
-                   playsinline webkit-playsinline preload="auto">
-                <source src="intro.mp4" type="video/mp4">
-            </video>
-            <div class="intro-light"></div>
-            <button class="intro-hint" type="button" tabindex="-1">
-                <span class="intro-play" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
-                </span>
-                Toca para abrir
-            </button>
-        </div>
+<!-- EDITAR: fecha y hora de la fiesta; de aqui sale la cuenta regresiva -->
+<body class="cerrada" data-iv-fecha="2027-12-31T19:00:00-04:00">
 
-        <!-- Música de fondo -->
-        <audio id="bgMusic" src="musica.mp3" loop preload="auto"></audio>
+<div id="puerta" role="button" tabindex="0" aria-label="Toca para abrir la invitación">
+  <video id="vid" src="intro.mp4" poster="intro-poster.jpg" playsinline webkit-playsinline preload="auto"></video>
+  <div id="toca"><span class="btn">Toca para abrir</span></div>
+  <button id="saltar" type="button">Saltar</button>
+</div>
+<audio id="bg" src="musica.mp3" loop preload="auto"></audio>
+<button id="mus" type="button" aria-label="Pausar música"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M9 17.5A3 3 0 1 1 7 14.7V5l12-2v12.5A3 3 0 1 1 17 12.7V7L9 8.3z"/></svg></button>
+<canvas id="chispas" aria-hidden="true"></canvas>
 
-        <!-- Reproductor de música -->
-        <div id="musicPlayer" class="music-player" style="display: none;">
-            <button id="musicToggle" class="music-button modern-icon" title="Reproducir/Pausar música">
-                <svg id="volumeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none">
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="#A95F73" stroke="#fff" stroke-width="1"></polygon>
-                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.08" stroke="#A95F73" stroke-width="2"></path>
-                    <circle cx="6.5" cy="12" r="1" fill="#D98FA3"/>
-                </svg>
-            </button>
-        </div>
+<main id="todo"><div id="luz"></div>
 
-        <!-- Hero Section -->
-        <div class="hero-section" data-butterflies="2">
-            <img class="hero-bg" src="foto0.jpg?v=2" alt="Portada XV años de Yerianny Valentina Peña Rosario">
-            <div class="hero-overlay"></div>
-            <div class="hero-velo" aria-hidden="true"></div>
-            <div class="top-garland">
-                <img src="separador-flores.png" alt="">
-            </div>
-            <div class="hero-content">
-                <div class="hero-text">
-                    <div class="date date-hidden" aria-hidden="true">04.12.2027</div>
-                    <p class="hero-kicker">Mis XV Años</p>
-                    <h1 class="names">Yerianny<br>Valentina</h1>
-                    <p class="names-apellidos">Peña Rosario</p>
-                    <p class="hero-frase">Quince primaveras han florecido en mi vida,<br>y hoy quiero celebrarlas contigo.</p>
-                    <div class="scroll-indicator">
-                        <div class="scroll-mouse">
-                            <div class="scroll-wheel"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+<section id="portada">
+  <div id="marco"><!-- EDITAR: para otra quinceanera cambia solo img/portada.jpg (vertical, ella a la izquierda); las letras van aparte -->
+  <img class="foto" src="img/portada.jpg" width="941" height="1672" alt="Yerianny en el bosque encantado">
+  <img class="foto letras" src="img/letras.webp" width="941" height="1672" alt="Hay sueños que también florecen. Mis 15 Años">
+  <div id="fecha">31.12.2027</div>
+  <span class="halo" style="left:-6%;top:13%;width:40%;height:19%"></span><span class="halo" style="right:-7%;top:16%;width:24%;height:11%;animation-delay:-2s"></span><span class="halo" style="left:-8%;top:52%;width:36%;height:16%;animation-delay:-1s"></span></div>
+  <img class="pie" src="img/marco-inferior.webp" width="1024" height="1536" alt="" style="height:auto">
+  <div class="t"><h1>Yerianny<br>Valentina</h1><p style="font-weight:500">Te invito a mi noche soñada</p></div>
+</section>
 
-        <!-- Content -->
-        <div class="content">
-        <!-- Bloque con fondo de bosque: Faltan + Fiesta de XV -->
-        <div class="bosque-wrapper">
-        <!-- Countdown -->
-        <section class="countdown-section" data-butterflies="1">
-            <h2 class="section-title">Faltan</h2>
-            <div class="countdown-container">
-                <div class="countdown-item">
-                    <div class="countdown-number" id="days">00</div>
-                    <div class="countdown-label">DÍAS</div>
-                </div>
-                <div class="countdown-item">
-                    <div class="countdown-number" id="hours">00</div>
-                    <div class="countdown-label">HORAS</div>
-                </div>
-                <div class="countdown-item">
-                    <div class="countdown-number" id="minutes">00</div>
-                    <div class="countdown-label">MINUTOS</div>
-                </div>
-                <div class="countdown-item">
-                    <div class="countdown-number" id="seconds">00</div>
-                    <div class="countdown-label">SEGUNDOS</div>
-                </div>
-            </div>
-        </section>
+<section id="fiesta"><div class="bq"></div>
+  <h2 class="rv">Faltan</h2>
+  <div id="cuenta"><span><b id="dia">0</b>días</span><span><b id="hor">00</b>horas</span><span><b id="min">00</b>min</span><span><b id="seg">00</b>seg</span></div>
+  <img id="corona" src="img/icono-corona.png" alt="">
+  <h2 class="m rv">Fiesta de XV Años</h2>
+  <p class="g rv">Viernes 31 de diciembre<br>7:00 p.m.</p>
+  <p class="g rv" style="font-size:clamp(19px,5.2vw,23px)">Salón Jardín Encantado</p>
+  <p class="rv">Av. Las Flores #123<br>Santo Domingo</p>
+  <a class="btn vd" style="margin-top:4%" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Santo+Domingo">¿Cómo llegar?</a>
+</section>
 
-        <!-- Fecha y Lugar -->
-        <section class="events-section" data-butterflies="2">
-            <div class="events-container events-container-single">
-                <!-- Fiesta de XV -->
-                <div class="event-card">
-                    <div class="event-icon modern-icon tiara-icon">
-                        <img src="icono-corona.png" alt="Corona dorada" class="icon-img">
-                    </div>
-                    <h3 class="event-title">Fiesta de XV Años</h3>
-                    <div class="event-details">
-                        <h4>Día</h4>
-                        <p>Sábado 4 de Diciembre<br>7:00&nbsp;PM</p>
-                        <p class="event-punctuality">La recepción sigue a la bienvenida</p>
-                    </div>
-                    <div class="event-details">
-                        <h4>Lugar</h4>
-                        <p>Salón Jardín Encantado</p>
-                        <p class="event-address">Av. Las Flores #123<br>Santo&nbsp;Domingo</p>
-                    </div>
-                    <button class="btn-wedding" onclick="openLocation('reception')">¿Cómo llegar?</button>
-                </div>
-            </div>
-        </section>
-        </div>
-        <!-- /bosque-wrapper -->
+<div id="jardin"><div class="lat"></div><img class="sup" src="img/marco-superior.webp" alt=""><img class="inf" src="img/marco-inferior.webp" alt="">
 
-        <!-- Photo Gallery -->
-        <!-- Bloque con marco de jardín: Retratos hasta el final -->
-        <div class="jardin-wrapper">
-        <!-- Invitado: solo sale con el enlace personal (?i=CODIGO) del panel de Invitavale -->
-            <div class="pase" data-iv-solo="personal" hidden>
-            <img src="ciervo.webp" alt="" width="517" height="700">
-            <div>
-                <p>Mi jardín te espera,</p>
-                <h3 data-iv="nombre"></h3>
-                <p><span data-iv="lugares"></span> <span data-iv="para"></span></p>
-            </div>
-        </div>
-            <section class="gallery-section" data-butterflies="3">
-            <div class="gallery-container">
-                <h2 class="section-title">Así fui floreciendo</h2>
-                <p class="section-subtitle">Cada foto guarda un pedacito de esta noche tan soñada</p>
-                
-                <!-- Carrusel en forma de arco: las fotos se deslizan solas -->
-                <div class="arco-carrusel" id="arcoCarrusel" role="region" aria-label="Fotos de los XV años. Toca o desliza para pasar a la siguiente.">
-                  <div class="arco-marco">
-                    <div class="arco-pista">
-                      <figure class="arco-slide"><img src="foto1.jpg" alt="Yerianny con su vestido de XV" draggable="false"><figcaption>Un sueño en flor</figcaption></figure>
-                      <figure class="arco-slide"><img src="foto2.jpg" alt="Yerianny mirando hacia atrás con su corona" draggable="false"><figcaption>Mi gran noche</figcaption></figure>
-                      <figure class="arco-slide"><img src="foto3.jpg" alt="Yerianny sentada sonriendo" draggable="false"><figcaption>Quince primaveras</figcaption></figure>
-                      <figure class="arco-slide"><img src="foto4.jpg" alt="Yerianny con su ramo de flores" draggable="false"><figcaption>Rodeada de flores</figcaption></figure>
-                    </div>
-                  </div>
-                  <button class="arco-flecha arco-prev" type="button" aria-label="Foto anterior">&#8249;</button>
-                  <button class="arco-flecha arco-next" type="button" aria-label="Foto siguiente">&#8250;</button>
-                  <div class="arco-puntos" aria-hidden="true"></div>
-                </div>
+<!-- Sale solo con el enlace personal del panel -->
+<section id="pase" data-iv-solo="personal" hidden><img src="img/ciervo.webp" alt=""><p>Mi jardín te espera,</p><h3 data-iv="nombre" style="font-size:27px"></h3><p><span data-iv="lugares"></span> <span data-iv="para"></span></p></section>
 
-                <div class="carousel-counter">
-                  <span id="currentSlide">1</span> / <span id="totalSlides">4</span> fotos · toca o desliza
-                </div>
+<section id="fotos"><h2 class="rv">Así fui floreciendo</h2>
+  <div id="arco" role="group" aria-label="Fotos. Toca o desliza para ver la siguiente">
+    <figure class="si"><img src="img/foto1.jpg" alt="Yerianny con su vestido de XV" draggable="false"><figcaption>Un sueño en flor</figcaption></figure>
+    <figure><img src="img/foto2.jpg" alt="Yerianny con su corona" draggable="false"><figcaption>Mi gran noche</figcaption></figure>
+    <figure><img src="img/foto3.jpg" alt="Yerianny sentada, sonriendo" draggable="false"><figcaption>Quince primaveras</figcaption></figure>
+    <figure><img src="img/foto4.jpg" alt="Yerianny con su ramo" draggable="false"><figcaption>Rodeada de flores</figcaption></figure>
+  </div><div id="mini"></div></section>
 
-            </div>
-        </section>
+<section id="detalles"><h2 class="rv">Detalles</h2>
+  <div class="ficha rv"><img class="ico" src="img/vestido.webp" alt="" style="width:176px;margin-bottom:-34px">
+    <div class="card"><h3>Código de vestimenta</h3><p class="lema">Formal, en colores pastel</p>
+    <div id="tonos" role="list" aria-label="Colores sugeridos"><span role="listitem"><img src="img/m0.webp" alt="">Azul</span><span role="listitem"><img src="img/m1.webp" alt="">Verde</span><span role="listitem"><img src="img/m2.webp" alt="">Lila</span><span role="listitem"><img src="img/m3.webp" alt="">Amarillo</span><span role="listitem"><img src="img/m4.webp" alt="">Durazno</span></div>
+    <button class="btn" id="ver" aria-expanded="false">Ver ideas</button>
+    <div class="mas" id="ideas"><div><img id="ropa" src="img/vestuario.webp" width="1300" height="867" style="height:auto" alt="Vestidos largos y camisas con pantalón formal en un perchero dorado"></div></div>
+    <p class="nota">Sin colores fosforescentes ni brillos</p></div></div>
+  <div class="ficha rv"><img class="ico farol" src="img/farol.webp" alt="" style="width:138px;margin-bottom:-22px">
+    <div class="card"><h3>Una noche para<br>jóvenes y adultos</h3><p style="margin-top:10px">Con mucho cariño, les pedimos que los más pequeños se queden en casa.</p></div></div></section>
 
-        <!-- Party Information -->
-        <section class="party-section" data-butterflies="3">
-            <div class="party-container">
-                <h2 class="section-title">Detalles</h2>
-                <p class="section-subtitle">Hagamos juntos una fiesta épica. Aquí algunos detalles a tener en cuenta.</p>
+<section id="album"><h2 class="rv">Comparte tus fotos</h2>
+  <div id="escena"><button id="hada" aria-label="Toca el hada para ver el código QR"><img src="img/hada.webp" width="489" height="700" alt=""></button><div id="qr"><p>Toca el hada</p></div><canvas role="img" aria-label="Código QR del álbum de fotos"></canvas></div>
+  <!-- EDITAR: este enlace y el codigo QR (variable QR) deben ser del mismo album -->
+  <a class="btn" style="margin-top:22px" target="_blank" rel="noopener" href="https://photos.app.goo.gl/qW3GZHucnAkyncnz8">Subir fotos</a></section>
 
-                <div class="party-grid">
-                    <div class="party-card">
-                        <div class="party-icon modern-icon bowtie-icon">
-                            <img src="icono-vestimenta.png" alt="Vestido y traje" class="icon-img">
-                        </div>
-                        <h3>Código de Vestimenta</h3>
-                        <button class="btn-wedding" onclick="showDressCode()">Ver más</button>
-                    </div>
+<section id="regalos"><h2 class="rv">Regalos</h2><p class="rv" style="padding:0 70px;margin-top:10px">Si deseas regalarme algo más que tu hermosa presencia.</p>
+  <button id="caja" aria-label="Abrir el regalo y ver sugerencias" aria-expanded="false"><img src="img/regalo-caja.webp" alt=""><span class="r"></span><span id="rayo"></span><img id="tapa" src="img/regalo-tapa.webp" alt=""></button>
+  <p id="tr" style="margin-top:18px;font:italic 500 20px Play">Toca el regalo</p>
+  <div class="mas" id="sug"><div><div class="card sug"><h3>Sugerencias</h3><ul><li>Lluvia de sobres</li><li>Zara</li><li>Stradivarius</li><li>Bershka</li></ul></div></div></div></section>
 
-                    <div class="party-card">
-                        <div class="party-icon modern-icon">
-                            <svg width="70" height="70" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <rect x="6" y="18" width="52" height="36" rx="6" fill="#A95F73"/>
-                                <rect x="24" y="10" width="16" height="10" rx="2" fill="#A95F73"/>
-                                <circle cx="32" cy="36" r="11" fill="#FFF9F2"/>
-                                <circle cx="32" cy="36" r="6" fill="#A95F73"/>
-                                <circle cx="48" cy="26" r="2.5" fill="#FFF9F2"/>
-                            </svg>
-                        </div>
-                        <h3>Comparte tus Fotos</h3>
-                        <p>Ayúdanos a capturar cada momento, sube las fotos que tomes durante la fiesta.</p>
-                        <button class="btn-wedding" onclick="sharePhotos()">Subir Fotos</button>
-                    </div>
+<section id="confirmar"><button id="carta" type="button" aria-label="Abrir la confirmación"><img src="img/carta.webp" alt=""></button><h2 class="rv">Confirma tu asistencia</h2><p class="rv">Tu respuesta me ayuda a preparar todo para recibirte.</p>
+  <!-- Confirmacion del panel de Invitavale: se dibuja sola, igual que en las bodas -->
+  <div id="iv-confirmar" data-gracias="¡Nos vemos en el bosque!" data-extrano="Los voy a extrañar." data-placeholder="Déjame un mensaje (opcional)"></div>
+  <div id="fin"><p>Con cariño,</p><h2 class="rv">Yerianny Valentina</h2><img id="ciervo" class="rv" src="img/ciervo.webp" alt=""></div></section>
+</div>
+</main>
 
-                    <div class="party-card party-card-full">
-                        <div class="party-icon modern-icon">
-                            <img src="icono-nino.png" alt="Niño con globo" class="icon-img icono-nino">
-                        </div>
-                        <h3>Una noche para jóvenes y adultos</h3>
-                        <p>Con mucho cariño, esta celebración de XV años está pensada para jóvenes y adultos, por eso les pedimos que los más pequeños se queden en casa. ¡Gracias por comprender!</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<script>
+{
+const $=i=>document.getElementById(i),B=document.body,T=$('todo'),calma=matchMedia('(prefers-reduced-motion:reduce)').matches,lim=(v,a,b)=>Math.max(a,Math.min(b,v)),az=(a,b)=>a+Math.random()*(b-a);
 
-        <!-- Gifts -->
-        <section class="gifts-section" data-butterflies="2">
-            <img class="hada-volando" src="hada.webp" alt="" aria-hidden="true">
-            <div class="gifts-container">
-                <h2 class="section-title">Regalos</h2>
-                <p class="section-subtitle">Si deseas regalarme algo más que tu hermosa presencia.</p>
-                
-                <div class="gift-icon modern-icon">
-                    <img src="icono-regalo.png" alt="Regalo" class="icon-img">
-                </div>
-            </div>
-        </section>
+/* fecha sobre la foto (en el hueco donde va) */
+const F=document.querySelector('.foto');function ubica(){$('fecha').style.top=F.offsetWidth*1672/941*.5612+'px'}ubica();addEventListener('resize',ubica);
 
-        <!-- RSVP -->
-        <section class="rsvp-section" data-butterflies="1">
-            <div class="rsvp-container">
-                <h2 class="section-title">Confirma tu Asistencia</h2>
-                <p class="section-subtitle">Tu respuesta me ayuda a preparar todo para recibirte</p>
-                
-                <div class="whatsapp-icon modern-icon">
-                    <svg width="80" height="80" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="9" y="5" width="28" height="37" rx="4" fill="#A95F73"/><path d="M15 15h16M15 22h16M15 29h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="35" cy="36" r="9" fill="#fff"/><circle cx="35" cy="36" r="7" fill="#A95F73"/><path d="m31.6 36.2 2.5 2.5 4.6-5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </div>
+/* entrada: el video termina en luz dorada y de ahi aparece la portada */
+const P=$('puerta'),V=$('vid'),A=$('bg');let ini=false,fin=false,sono=false;
+function sonar(){if(sono)return;sono=true;try{A.currentTime=0}catch(e){}A.muted=false;A.play().catch(()=>$('mus').classList.add('no'))}
+function entrar(){if(fin)return;fin=true;sonar();P.classList.add('fuera');B.classList.remove('cerrada');scrollTo(0,0);for(let k=0;k<70;k++)chispa(az(0,W),az(0,H*.8),az(-.4,.4),az(-.9,-.1),az(8,26),az(60,190));setTimeout(()=>{V.pause();P.remove()},1600)}
+function abrir(){if(ini)return;ini=true;P.classList.add('va');A.muted=true;A.play().catch(()=>{});
+  V.play().catch(()=>{V.muted=true;V.play().catch(entrar)});V.addEventListener('ended',entrar);V.addEventListener('error',entrar);
+  V.addEventListener('timeupdate',()=>{if(V.currentTime>.8)sonar();if(V.currentTime>=9.45)entrar()});
+  setTimeout(()=>{if(V.currentTime<.1)entrar()},4500);setTimeout(entrar,15000)}
+P.addEventListener('click',abrir);P.addEventListener('keydown',e=>{if(e.target===P&&(e.key==='Enter'||e.key===' ')){e.preventDefault();abrir()}});
+$('saltar').addEventListener('click',e=>{e.stopPropagation();ini=true;entrar()});
+$('mus').addEventListener('click',()=>{const p=A.paused;p?A.play():A.pause();$('mus').classList.toggle('no',!p);$('mus').setAttribute('aria-label',p?'Pausar música':'Poner música')});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)A.pause();else if(sono&&!$('mus').classList.contains('no'))A.play().catch(()=>{})});
 
-                <!-- Confirmación del panel de Invitavale: se dibuja sola -->
-            <div id="iv-confirmar" data-placeholder="Déjame un mensaje (opcional)"></div>
-            </div>
-        </section>
+/* cuenta regresiva */
+const META=new Date(B.dataset.ivFecha),dd=n=>String(n).padStart(2,'0');
+function cuenta(){const s=Math.max(0,Math.floor((META-Date.now())/1e3));$('dia').textContent=Math.floor(s/86400);$('hor').textContent=dd(Math.floor(s/3600)%24);$('min').textContent=dd(Math.floor(s/60)%60);$('seg').textContent=dd(s%60)}cuenta();setInterval(cuenta,1000);
 
-        <!-- Footer -->
-        <footer class="footer" data-butterflies="1">
-            <div class="footer-content">
-                <p>Con cariño,</p>
-                <h3>Yerianny Valentina</h3>
-                <p class="footer-date">4 de Diciembre, 2027</p>
-            </div>
-        </footer>
-        <img class="ciervo-final" src="ciervo.webp" alt="" aria-hidden="true">
-        </div>
-        <!-- /jardin-wrapper -->
-        </div>
+/* aparecer */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('ve');io.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 
-        <!-- Modal Dress Code -->
-        <div id="dresscodeModal" class="modal-overlay" onclick="closeDressCodeModal(event)">
-            <div class="dresscode-modal" onclick="event.stopPropagation()">
-                <button class="modal-close" onclick="closeDressCodeModal()" aria-label="Cerrar">&times;</button>
-                <h2 class="modal-title-dark">Código de Vestimenta</h2>
-                <p class="modal-text-dark"><strong>Formal</strong> · solo colores pastel</p>
-                <div class="dresscode-colors dresscode-si">
-                    <span class="color-dot" style="background:#F6C9D4;" title="Rosa pastel"></span>
-                    <span class="color-dot" style="background:#C9E4F6;" title="Azul pastel"></span>
-                    <span class="color-dot" style="background:#D9F2D0;" title="Verde pastel"></span>
-                    <span class="color-dot" style="background:#E6D9F5;" title="Lila pastel"></span>
-                    <span class="color-dot" style="background:#FFF1C9;" title="Amarillo pastel"></span>
-                    <span class="color-dot" style="background:#FAD9C4;" title="Durazno pastel"></span>
-                </div>
-                <p class="modal-text-dark">No colores fosforescentes · No brillos</p>
-                <div class="dresscode-colors">
-                    <span class="color-dot" style="background:#39FF14;" title="No fosforescente"></span>
-                    <span class="color-dot" style="background:#FF2BD6;" title="No fosforescente"></span>
-                    <span class="color-dot" style="background:radial-gradient(circle at 30% 30%,#fff 0 8%,transparent 10%),radial-gradient(circle at 70% 60%,#fff 0 7%,transparent 9%),radial-gradient(circle at 45% 75%,#fff 0 6%,transparent 8%),linear-gradient(135deg,#c0c0c0,#8d8d8d);" title="No brillos"></span>
-                </div>
-            </div>
-        </div>
+/* polvo de luz: flota siempre y sigue el dedo */
+const C=$('chispas'),x=C.getContext('2d'),dp=Math.min(2,devicePixelRatio||1),es=document.createElement('canvas');es.width=es.height=64;
+{const z=es.getContext('2d');let g=z.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'#fffdf0');g.addColorStop(.1,'#ffe9a0');g.addColorStop(.24,'rgba(255,198,80,.5)');g.addColorStop(1,'rgba(255,198,80,0)');z.fillStyle=g;z.fillRect(0,0,64,64);z.fillStyle='rgba(255,246,205,.95)';for(const [a,b] of[[1.3,30],[30,1.3]]){z.beginPath();z.ellipse(32,32,a,b,0,0,7);z.fill()}}
+let W=390,H=800,Q=[],ult=scrollY;function talla(){W=C.clientWidth||390;H=C.clientHeight||800;C.width=W*dp;C.height=H*dp}talla();addEventListener('resize',talla);
+const fijo=Array.from({length:calma?0:30},()=>({x:Math.random(),y:Math.random(),s:az(9,30),f:az(0,7),v:az(.5,1.5),vy:az(4,16)}));
+function chispa(a,b,vx,vy,s,v){if(!calma&&Q.length<340)Q.push({x:a,y:b,vx,vy,s,v,t:0})}
+function polvo(a,b,n){for(let k=0;k<n;k++){const r=az(0,6.3),q=az(.2,2.6);chispa(a,b,Math.cos(r)*q,Math.sin(r)*q-.5,az(7,24),az(35,95))}}
+function luces(t){t/=1e3;x.setTransform(dp,0,0,dp,0,0);x.clearRect(0,0,W,H);const d=scrollY-ult;ult=scrollY;
+  for(const p of fijo){p.y-=(p.vy/60+d*.35)/H;if(p.y<-.05)p.y+=1.1;if(p.y>1.05)p.y-=1.1;const a=Math.max(0,Math.sin(t*p.v+p.f));if(a<.03)continue;x.globalAlpha=a*.95;const s=p.s*(.6+a*.4);x.drawImage(es,p.x*W+Math.sin(t*.5+p.f)*14-s/2,p.y*H-s/2,s,s)}
+  Q=Q.filter(p=>{p.t++;p.x+=p.vx;p.y+=p.vy-d*.6;p.vy+=.016;p.vx*=.985;const k=1-p.t/p.v;if(k<=0)return false;x.globalAlpha=Math.min(1,k*1.6);const s=p.s*(.4+k*.6);x.drawImage(es,p.x-s/2,p.y-s/2,s,s);return true});
+  requestAnimationFrame(luces)}
+if(!calma)requestAnimationFrame(luces);
+const loc=e=>{const r=C.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+addEventListener('pointerdown',e=>{if(fin)polvo(...loc(e),12)});addEventListener('pointermove',e=>{if(fin&&Math.random()<.6)polvo(...loc(e),1)});
+addEventListener('touchmove',e=>{if(fin&&Math.random()<.6)polvo(...loc(e.touches[0]),2)},{passive:true});
+const centro=e=>{const r=e.getBoundingClientRect(),c=C.getBoundingClientRect();return[r.left-c.left+r.width/2,r.top-c.top+r.height/2]};
 
-        <!-- Toast notification -->
-        <div id="toast" class="toast">
-            <div id="toastContent"></div>
-        </div>
+/* mariposas */
+const mp=(z,css,w)=>{const m=new Image();m.src='img/mariposa.webp';m.alt='';m.className='mp';m.style.cssText=css+`;width:${w}px;height:auto`;z.append(m);return m};
+[['portada','right:9%;top:70%;--a:-70px',50],['portada','left:5%;top:80%;--a:24px;--t:13s',34],['fiesta','left:16%;top:36%;--a:60px;--t:19s',38],['fotos','left:7%;top:40%;--a:30px',46],['fotos','right:8%;bottom:12%;--a:-90px;--t:14s',38],['detalles','right:6%;top:20%;--a:-24px',48],['detalles','left:6%;top:93%;--a:36px;--t:14s',38],['album','left:12%;top:34%;--a:40px',42],['regalos','right:12%;top:30%;--a:-60px',40],['fin','right:16%;top:52%;--a:-60px',46]].forEach(([z,c,w])=>mp($(z),c+`;animation-delay:-${az(0,9)}s`,w));
 
-        <script>
-        (function() {
-            try {
-                if ('caches' in window) {
-                    caches.keys().then(keys => keys.forEach(k => caches.delete(k))).catch(() => {});
-                }
-                if ('serviceWorker' in navigator) {
-                    navigator.serviceWorker.getRegistrations().then(regs => regs.forEach(r => r.unregister())).catch(() => {});
-                }
-            } catch(e) {}
-        })();
-        </script>
-        <script src="JAVAB.js?v=28" defer></script>
-    <script src="https://invitavale.com/Administraci-n/v2/assets/invitacion.js" defer></script>
+/* fotos */
+{const f=[...$('arco').children];let n=0,ti;f.forEach((g,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ver foto '+(i+1));b.setAttribute('aria-pressed',!i);b.append(g.querySelector('img').cloneNode());b.firstChild.alt='';b.onclick=()=>ir(i);$('mini').append(b)});
+const ir=(i,solo)=>{n=(i+f.length)%f.length;f.forEach((g,k)=>g.classList.toggle('si',k===n));[...$('mini').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===n));if(!solo){const[a,b]=centro($('arco'));for(let k=0;k<5;k++)polvo(a+az(-120,120),b+az(-180,180),5)}clearInterval(ti);if(!calma)ti=setInterval(()=>ir(n+1,1),4000)};ir(0,1);
+let ax=null;$('arco').addEventListener('pointerdown',e=>ax=e.clientX);$('arco').addEventListener('pointerup',e=>{if(ax===null)return;const d=e.clientX-ax;ax=null;ir(n+(d>30?-1:1))});$('arco').addEventListener('pointercancel',()=>ax=null)}
+
+/* vestimenta */
+$('ver').onclick=()=>{const a=$('ideas').classList.toggle('ve');$('ver').textContent=a?'Ocultar ideas':'Ver ideas';$('ver').setAttribute('aria-expanded',a)};
+
+/* el hada sopla polvo dorado y se forma el codigo QR */
+const QR='111111100111001111111011001111111,100000101101010010100101101000001,101110101110100111001001101011101,101110100111001000010011101011101,101110100111010110001010101011101,100000100100000101110110101000001,111111101010101010101010101111111,000000000011011011101011000000000,011101100110110011010110000000110,110100010001110110111001001101101,011110101000001111000001000111001,100111000010110110101000111101010,011110101110010100100010110001011,011100000110110010101101101100110,111011111101010011010100001101100,110100001101010000000101011001100,011000111010100101011110111010100,111001010011011010001111101011011,010100110010110101000010001110110,111010011101110111010000101010010,011111100001110010101101000011100,110110000100000111110101011000101,001000111001011010001001101110011,011110001011000100100001010011001,101100100010111010110010111111101,000000001111111000011011100011000,111111100000010010010111101010000,100000101100101110100111100011101,101110100110011000000111111110110,101110101001100011001010000101011,101110101101010010000100001101000,100000101001001001010001111111001,111111100011001001001101000011100'.split(','),n=QR.length,E=$('escena'),cq=E.querySelector('canvas'),z=cq.getContext('2d'),dq=Math.min(3,devicePixelRatio||1);cq.width=330*dq;cq.height=500*dq;
+const cel=Math.floor(186*dq/n)/dq,LX=Math.round((165-cel*n/2)*dq)/dq,LY=Math.round((367-cel*n/2)*dq)/dq;let G=[],on=false;
+for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(QR[r][c]==='1')G.push({r,c,h:1.1+(r/n)*2.1+Math.random()*.8,k:Math.random()<.42,q:az(-34,34),w:az(-26,26),s:az(6,15)});
+function qr(t){z.setTransform(dq,0,0,dq,0,0);z.clearRect(0,0,330,500);z.fillStyle='#1f3b17';let vivo=false;
+  for(const g of G){const k=t===Infinity?1:lim((t-g.h)/.3,0,1);if(k<1)vivo=true;if(k>0){const s=cel*k,o=(cel-s)/2;z.globalAlpha=1;z.fillRect(LX+g.c*cel+o,LY+g.r*cel+o,s,s)}}
+  if(t!==Infinity)for(const g of G){if(!g.k)continue;const u=(t-g.h+1.15)/1.15;if(u<=0||u>=1.12)continue;vivo=true;const v=Math.min(1,u),e=v*v*(3-2*v),i=1-e,X=LX+(g.c+.5)*cel,Y=LY+(g.r+.5)*cel,a=i*i*158+2*i*e*(18+g.q)+e*e*X,b=i*i*52+2*i*e*(130+g.w)+e*e*Y;z.globalAlpha=u>1?1-(u-1)/.12:Math.min(1,u*5);z.drawImage(es,a-g.s/2,b-g.s/2,g.s,g.s)}
+  return vivo}
+function sopla(){if(on)return;on=true;E.classList.add('on');if(calma)return qr(Infinity);let t0;requestAnimationFrame(function paso(t){t0??=t;if(qr((t-t0)/1e3))requestAnimationFrame(paso);else{qr(Infinity);const[a,b]=centro($('qr'));for(let k=0;k<10;k++)polvo(a+(k%2?1:-1)*118,b+az(-110,110),4)}})}
+$('hada').onclick=$('qr').onclick=sopla;
+
+/* la carta abre la confirmacion; al responder, lluvia de luz */
+$('carta').onclick=()=>{const b=document.querySelector('#iv-confirmar [data-x=abrir]');polvo(...centro($('carta')),40);b?b.click():$('iv-confirmar').scrollIntoView({behavior:'smooth',block:'center'})};
+document.addEventListener('invitavale:respondido',()=>{for(let k=0;k<110;k++)chispa(az(0,W),az(-60,H*.5),az(-.4,.4),az(.3,1.4),az(9,30),az(90,220))});
+
+/* regalo */
+{const c=$('caja');[[-118,-70,-30,.1],[78,-112,26,.35],[-96,-118,12,.6],[84,-20,40,.8]].forEach(([a,b,r,d])=>mp(c,`--x:${a}px;--y:${b}px;--r:${r}deg;--d:${d}s`,52));
+c.onclick=()=>{const a=c.classList.toggle('on');c.setAttribute('aria-expanded',a);$('sug').classList.toggle('ve',a);$('tr').style.visibility=a?'hidden':'';if(a){const[p,q]=centro(c);for(let k=0;k<70;k++)chispa(p+az(-50,50),q-20,az(-1.7,1.7),az(-4,-1),az(8,26),az(60,130))}}}
+}
+</script>
+<script src="https://invitavale.com/Administraci-n/v2/assets/invitacion.js" defer></script>
 </body>
 </html>
